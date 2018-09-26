@@ -63,6 +63,8 @@ OPTIONS:
   packet normally, or not to wait in flood mode. Only super-user may set interval to values less 0.2 seconds. 
 
   Output:
+![screenshot 8 5](https://user-images.githubusercontent.com/43512748/46100338-c1088500-c1e6-11e8-81b8-ecc78e2464b0.png)
+
 
 # 5)-I option:
 
