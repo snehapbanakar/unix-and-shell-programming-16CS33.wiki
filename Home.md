@@ -35,21 +35,9 @@ OPTIONS:
 
 
 # 3)-h option:
- -h     Show help.
+  -h     
 
-  Description: -i interval
-              Wait interval seconds between sending each packet.  The  default
-              is  to  wait for one second between each packet normally, or not
-              to wait in flood mode. Only super-user may set interval to  val‐
-              ues less 0.2 seconds.
-
-              -I interface
-              interface is either an address, or an interface name.  If inter‐
-              face is an address, it sets source address to  specified  inter‐
-              face address.  If interface in an interface name, it sets source
-              interface to specified interface.  For ping6, when doing ping to
-              a link-local scope address, link specification (by the '%'-nota‐
-              tion in destination, or by this option) is required.
+  Description:Show help
 
   Output:
 ![screenshot 8 4](https://user-images.githubusercontent.com/43512748/46100249-8acb0580-c1e6-11e8-912c-761579e50211.png)
