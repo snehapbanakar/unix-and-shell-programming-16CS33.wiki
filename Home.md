@@ -3,7 +3,7 @@ Welcome to the unix-and-shell-programming-16CS33 wiki!
 
 OPTIONS:
 
-1)-f option:
+# 1)-f option:
 
 
  -f     Flood ping. 
@@ -52,6 +52,8 @@ OPTIONS:
               tion in destination, or by this option) is required.
 
   Output:
+![screenshot 8 4](https://user-images.githubusercontent.com/43512748/46100249-8acb0580-c1e6-11e8-912c-761579e50211.png)
+
 
 # 4)-i option:
 
