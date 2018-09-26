@@ -74,5 +74,7 @@ OPTIONS:
   When pinging IPv6 link-local address this option is required. 
 
   Output:
+![screenshot 8 6](https://user-images.githubusercontent.com/43512748/46100392-e85f5200-c1e6-11e8-8275-085294346c51.png)
+
 
 
