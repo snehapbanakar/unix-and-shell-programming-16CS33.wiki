@@ -30,6 +30,8 @@ OPTIONS:
  label.
 
  Output:
+![screenshot 8 3](https://user-images.githubusercontent.com/43512748/46100150-5bb49400-c1e6-11e8-970d-da35d7c06123.png)
+
 
 
 # 3)-h option:
