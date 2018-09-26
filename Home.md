@@ -17,6 +17,8 @@ OPTIONS:
  may use this option with zero interval.
 
  Output:
+![screenshot 8 2](https://user-images.githubusercontent.com/43512748/46100088-39227b00-c1e6-11e8-8497-96b837577fa6.png)
+
 
 
 # 2)-F option:
